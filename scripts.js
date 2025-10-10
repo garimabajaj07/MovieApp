@@ -62,7 +62,7 @@ buttons.forEach((button) => {
             const url = config.endpoints[id]
             const result = await fetchDataFromURL(url, options)
             config.fetchedData[id] = result.results;
-            displayOnClick()
+            displayOnClick(id)
             console.log(config.fetchedData);
         }
     })
